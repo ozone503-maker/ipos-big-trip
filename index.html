@@ -573,7 +573,7 @@ function drawKudoken(x,y,r,bob){
   glow.addColorStop(1,'rgba(56,189,248,0)');
   ctx.fillStyle=glow;circ(x,yy,r+18+Math.sin(tick*0.12)*3);
   var spin=Math.abs(Math.cos(tick*0.09+x*0.02));
-  var w=r*(0.3+0.7*spin);
+  var w=r*(0.85+0.15*spin);  /* keep nearly circular */
   ctx.fillStyle='#22d3ee';ell(x,yy,w,r);
   ctx.strokeStyle='#0ea5e9';ctx.lineWidth=2.8;
   ctx.beginPath();ctx.ellipse(x,yy,w,r,0,0,7);ctx.stroke();
@@ -584,7 +584,7 @@ function drawKudoken(x,y,r,bob){
     ctx.beginPath();ctx.moveTo(x,yy);
     ctx.lineTo(x+Math.cos(a)*w*0.62,yy+Math.sin(a)*r*0.62);ctx.stroke();
   }
-  ctx.fillStyle='#e0f2fe';circ(x,yy,3.2);
+  ctx.fillStyle='#e0f2fe';circ(x,yy,r*0.35);
   ctx.fillStyle='rgba(224,242,254,.9)';
   var sx=x+w+4,sy=yy-r-4;
   ctx.fillRect(sx-1,sy-6,2,12);ctx.fillRect(sx-6,sy-1,12,2);
@@ -719,7 +719,7 @@ function drawStarShape(x,y,r,color,rot){
   ctx.fillStyle='#14532d';circ(0,0,r*0.2);
   ctx.restore();
 }
-/* Ipo: tall pink dog, plain white cap, blue eyes, floral top.
+/* Ipo: tall pink anthropomorphic humanoid, white cap, blue eyes, floral top.
    opts: run(phase|null) air crouch climb punch outfit */
 function drawIpo(x,feetY,face,s,opts){
   opts=opts||{};
