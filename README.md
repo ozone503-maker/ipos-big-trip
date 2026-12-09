@@ -31,8 +31,19 @@ on desktop.
 - Final boss: the Mantis Queen, fought in a three-layer arena with
   screen shake, hit-stop, particles, and slow-mo.
 
+## Character Art
+
+Reference images for the cast, in the repo root. Character art should
+match these photos.
+
+- mantis-alien.jpg
+- robot-utility-hat.jpg
+- robot-hawaiian-and-monkey.jpg
+- toad-beach.jpg
+- pink-skeleton-robot.jpg
+- robot-mic-hat.jpg
+- ipo-and-frog-phones.jpg
+
 ## Next
 
-Graphics cleanup pass. The game is one self-contained `index.html`;
-character art should match the reference photos in the repo's
-character-refs when they land.
+Graphics cleanup pass in progress.
