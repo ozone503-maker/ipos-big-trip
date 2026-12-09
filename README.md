@@ -53,3 +53,12 @@ Ipo's Big Trip — a mushroom-high / psychedelic neon adventure.
 Introduces Fruity Puppy fruits (lilikoi, papaya, ice cream bean, aloe, spearmint, hibiscus) and branded characters.
 Kudokens are the blue crypto tokens you collect.
 Visuals updated with stronger glows, fruit-specific art, and a subtle trip overlay.
+
+## Neon Trip Update (Dec 2026)
+- Title changed to **Ipo's Big Trip**
+- Stronger psychedelic neon overlay (purple/cyan/pink color cycling, edge pulses)
+- Boosted kudoken and fruit glows for more "valuable crypto + power-up" feel
+- Darker background + trippy framing to match the mushroom-high theme
+- Fruits (lilikoi/papaya/etc.) and branded characters remain the core loop
+
+Play by opening index.html. Touch controls on phone, keyboard on desktop.
