@@ -65,3 +65,6 @@ Play by opening index.html. Touch controls on phone, keyboard on desktop.
 
 - Added ipo-white-tee-shorts-crocs.jpg reference
 - Updated Ipo default outfit to white t-shirt, shorts, and pink Crocs
+
+## Official Ipo Reference
+- ipo-official-white-tee-shorts-crocs.jpg — Ipo always wears pants/shorts + white t-shirt + pink Crocs
