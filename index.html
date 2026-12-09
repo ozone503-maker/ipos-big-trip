@@ -719,7 +719,7 @@ function drawStarShape(x,y,r,color,rot){
   ctx.fillStyle='#14532d';circ(0,0,r*0.2);
   ctx.restore();
 }
-/* Ipo: tall pink anthropomorphic humanoid, white cap, blue eyes, floral top.
+/* Ipo: tall pink anthropomorphic dog-humanoid, floppy ears, blue eyes, white t-shirt, shorts, pink Crocs.
    opts: run(phase|null) air crouch climb punch outfit */
 function drawIpo(x,feetY,face,s,opts){
   opts=opts||{};
@@ -752,14 +752,16 @@ function drawIpo(x,feetY,face,s,opts){
     ctx.fillStyle='#292524';rr(-12,-48,25,32,8);ctx.fill();
     ctx.fillStyle='#f97316';ctx.fillRect(-12,-34,25,4);
     ctx.fillStyle='#44403c';rr(-11,-18,23,8,4);ctx.fill();
-  }else{ /* light-blue floral top + teal shorts */
-    ctx.fillStyle='#ff8fab';rr(-11,-46,23,30,9);ctx.fill();
-    ctx.fillStyle='#a8d8ea';rr(-12,-48,25,20,8);ctx.fill();
-    ctx.fillStyle='#ffffff';
-    [[-6,-42],[5,-37],[-2,-31],[8,-44]].forEach(function(d){circ(d[0],d[1],2.8);});
-    ctx.fillStyle='#ffd166';
-    [[-6,-42],[5,-37],[-2,-31],[8,-44]].forEach(function(d){circ(d[0],d[1],1.1);});
-    ctx.fillStyle='#0e9594';rr(-11,-28,23,12,5);ctx.fill();
+  }else{ /* white t-shirt + shorts + pink Crocs */
+    ctx.fillStyle='#ffffff';rr(-13,-48,26,22,6);ctx.fill(); /* white t-shirt */
+    ctx.fillStyle='#e8e8e8';rr(-13,-30,26,4,2);ctx.fill();
+    ctx.fillStyle='#ff8fab';rr(-12,-26,24,14,5);ctx.fill(); /* pink shorts */
+    ctx.fillStyle='#f2789f';rr(-12,-16,24,4,2);ctx.fill();
+    /* pink Crocs on feet */
+    ctx.fillStyle='#ff69b4';
+    ell(s1[0]+3,s1[1]+2,10,6);ell(s2[0]+3,s2[1]+2,10,6);
+    ctx.fillStyle='#ff1493';
+    ell(s1[0]+3,s1[1]+1,6,3);ell(s2[0]+3,s2[1]+1,6,3);
   }
   ctx.strokeStyle='#f2789f';ctx.lineWidth=8;
   ctx.beginPath();

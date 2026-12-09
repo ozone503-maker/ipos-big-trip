@@ -62,3 +62,6 @@ Visuals updated with stronger glows, fruit-specific art, and a subtle trip overl
 - Fruits (lilikoi/papaya/etc.) and branded characters remain the core loop
 
 Play by opening index.html. Touch controls on phone, keyboard on desktop.
+
+- Added ipo-white-tee-shorts-crocs.jpg reference
+- Updated Ipo default outfit to white t-shirt, shorts, and pink Crocs
